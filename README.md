@@ -6,7 +6,7 @@ Switch the position between time and date on your GNOME lockscreen. Also reduce 
 
 ## Install
 
-Copy this directory to `~/.local/share/gnome-shell/extensions/macos-lockscreen@fayyeon.github.io/`, then enable the extension with GNOME Extensions. Reload GNOME Shell or sign out and back in to apply changes to the lock screen.
+Copy this directory to `~/.local/share/gnome-shell/extensions/date-above-time@fayyeon.github.io/`, then enable the extension with GNOME Extensions. Reload GNOME Shell or sign out and back in to apply changes to the lock screen.
 
 ## Files
 
