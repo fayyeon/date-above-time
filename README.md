@@ -1,6 +1,8 @@
-# Date Above Time
+<div align="center">
 
-A GNOME Shell extension that places the date above the lock-screen clock and raises the clock.
+# **Date Above Time**
+Switch the position between time and date on your GNOME lockscreen. Also reduce the position between them & put 'em higher on the lockscreen!
+</div>
 
 ## Install
 
@@ -11,3 +13,6 @@ Copy this directory to `~/.local/share/gnome-shell/extensions/macos-lockscreen@f
 - `extension.js` implements the lock-screen layout change.
 - `metadata.json` defines the extension identity and supported GNOME Shell versions.
 - `stylesheet.css` adjusts the date and time spacing.
+
+## License
+Licensed under the [MIT License](LICENSE).
