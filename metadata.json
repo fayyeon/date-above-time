@@ -1,0 +1,8 @@
+{
+  "uuid": "macos-lockscreen@fayyeon.github.io",
+  "name": "Date Above Time",
+  "description": "Places the date above the clock and moves the clock higher on the lock screen.",
+  "url": "https://github.com/fayyeon/date-above-time",
+  "shell-version": ["51", "50", "49", "48", "47", "46"],
+  "session-modes": ["user", "unlock-dialog"]
+}
