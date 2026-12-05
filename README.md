@@ -1,6 +1,6 @@
 # Date Above Time
 
-A GNOME Shell extension that places the date above the lock-screen clock and raises the clock while leaving the password prompt centered.
+A GNOME Shell extension that places the date above the lock-screen clock and raises the clock.
 
 ## Install
 
