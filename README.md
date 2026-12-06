@@ -1,7 +1,7 @@
 <div align="center">
 
 # **Date Above Time**
-Switch the position between time and date on your GNOME lockscreen. Also reduce the position between them & put 'em higher on the lockscreen!
+Make your GNOME's lock screen's date & time looks more macOS-y by switching the position between time and date on the lockscreen, reduce the gap between date & time, and put them higher on the lockscreen.
 </div>
 
 ## Install
